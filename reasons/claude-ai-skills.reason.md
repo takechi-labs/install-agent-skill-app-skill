@@ -2,7 +2,7 @@
 sources:
   S1:
     name: "Claude CodeとCodexのプロジェクトフォルダ共通化"
-    url: "https://app.notion.com/p/42df2fd6925e81a4bd6eeab5fa13186a"
+    url: "https://github.com/takechi-labs/jayt-knowledgebase-shared/blob/main/deliverable/Claude%20CodeとCodexのプロジェクトフォルダ共通化.md"
     checked: "2026-12-05"
 ---
 
